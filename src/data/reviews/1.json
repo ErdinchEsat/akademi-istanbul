@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "user": {
+      "name": "Mehmet Kaya",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop&crop=face"
+    },
+    "rating": 5,
+    "text": "Harika bir kurs! React'i sıfırdan öğrendim ve şimdi profesyonel projeler geliştirebiliyorum. Hocanın anlatımı çok net ve örnekler çok faydalı.",
+    "date": "2024-03-15T10:30:00Z",
+    "helpful": 12
+  },
+  {
+    "id": "2",
+    "user": {
+      "name": "Ayşe Demir",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=40&h=40&fit=crop&crop=face"
+    },
+    "rating": 5,
+    "text": "React hooks konusunu çok iyi anlattı. useEffect ve useState kullanımını artık çok rahat yapabiliyorum. Teşekkürler!",
+    "date": "2024-03-10T14:20:00Z",
+    "helpful": 8
+  },
+  {
+    "id": "3",
+    "user": {
+      "name": "Can Özkan",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=40&h=40&fit=crop&crop=face"
+    },
+    "rating": 4,
+    "text": "Güzel bir kurs ama Redux kısmı biraz hızlı geçildi. Daha fazla örnek olabilirdi. Genel olarak memnunum.",
+    "date": "2024-03-05T09:15:00Z",
+    "helpful": 5
+  },
+  {
+    "id": "4",
+    "user": {
+      "name": "Zeynep Yılmaz",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=40&h=40&fit=crop&crop=face"
+    },
+    "rating": 5,
+    "text": "React Router kısmı çok faydalıydı. SPA geliştirme konusunda çok şey öğrendim. Projelerimde hemen uyguladım.",
+    "date": "2024-02-28T16:45:00Z",
+    "helpful": 15
+  },
+  {
+    "id": "5",
+    "user": {
+      "name": "Ali Veli",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=40&h=40&fit=crop&crop=face"
+    },
+    "rating": 4,
+    "text": "İyi bir başlangıç kursu. Temel konular güzel anlatılmış. İleri seviye konular için başka kurslar da bekliyorum.",
+    "date": "2024-02-20T11:30:00Z",
+    "helpful": 7
+  }
+]
