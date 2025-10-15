@@ -1,0 +1,117 @@
+{
+  "courseId": "python-fundamentals",
+  "weeks": [
+    {
+      "id": "week-1",
+      "title": "Python Temelleri",
+      "summary": "Python programlama dilinin temelleri ve syntax",
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "title": "Python Kurulumu ve İlk Adımlar",
+          "duration": "22:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "description": "Python kurulumu, IDE seçimi ve temel syntax kuralları"
+        },
+        {
+          "id": "lesson-1-2",
+          "title": "Veri Tipleri ve Değişkenler",
+          "duration": "28:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+          "description": "Python veri tipleri, değişken tanımlama ve operatörler"
+        },
+        {
+          "id": "lesson-1-3",
+          "title": "String ve List İşlemleri",
+          "duration": "32:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "description": "String manipülasyonu, list oluşturma ve temel işlemler"
+        }
+      ]
+    },
+    {
+      "id": "week-2",
+      "title": "Kontrol Yapıları ve Fonksiyonlar",
+      "summary": "Koşullu ifadeler, döngüler ve fonksiyon tanımlama",
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "title": "If-Else ve Karşılaştırma Operatörleri",
+          "duration": "25:40",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "description": "Koşullu ifadeler, mantıksal operatörler ve karşılaştırma"
+        },
+        {
+          "id": "lesson-2-2",
+          "title": "For ve While Döngüleri",
+          "duration": "30:25",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "description": "Döngü yapıları, range fonksiyonu ve döngü kontrolü"
+        },
+        {
+          "id": "lesson-2-3",
+          "title": "Fonksiyon Tanımlama ve Kullanımı",
+          "duration": "35:10",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+          "description": "Fonksiyon oluşturma, parametreler ve return değerleri"
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "title": "Veri Yapıları ve Dosya İşlemleri",
+      "summary": "Dictionary, tuple, set ve dosya okuma/yazma",
+      "lessons": [
+        {
+          "id": "lesson-3-1",
+          "title": "Dictionary ve Tuple",
+          "duration": "28:45",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "description": "Dictionary oluşturma, tuple kullanımı ve temel işlemler"
+        },
+        {
+          "id": "lesson-3-2",
+          "title": "Set ve List Comprehension",
+          "duration": "26:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "description": "Set operasyonları ve list comprehension kullanımı"
+        },
+        {
+          "id": "lesson-3-3",
+          "title": "Dosya Okuma ve Yazma",
+          "duration": "33:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "description": "Dosya açma, okuma, yazma ve exception handling"
+        }
+      ]
+    },
+    {
+      "id": "week-4",
+      "title": "Object-Oriented Programming",
+      "summary": "Sınıflar, nesneler ve OOP kavramları",
+      "lessons": [
+        {
+          "id": "lesson-4-1",
+          "title": "Class ve Object Kavramları",
+          "duration": "38:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+          "description": "Sınıf tanımlama, nesne oluşturma ve attribute kullanımı"
+        },
+        {
+          "id": "lesson-4-2",
+          "title": "Method ve Constructor",
+          "duration": "32:45",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+          "description": "Method tanımlama, __init__ constructor ve self kullanımı"
+        },
+        {
+          "id": "lesson-4-3",
+          "title": "Inheritance ve Encapsulation",
+          "duration": "29:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+          "description": "Kalıtım, encapsulation ve OOP prensipleri"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "Teknoloji",
+    "color": "#0ea5e9",
+    "icon": "laptop",
+    "description": "Yazılım geliştirme, veri bilimi, yapay zeka ve dijital dönüşüm"
+  },
+  {
+    "id": "2",
+    "name": "İş Dünyası",
+    "color": "#10b981",
+    "icon": "briefcase",
+    "description": "Girişimcilik, yönetim, pazarlama ve finans"
+  },
+  {
+    "id": "3",
+    "name": "Kişisel Gelişim",
+    "color": "#f59e0b",
+    "icon": "user",
+    "description": "Liderlik, iletişim, zaman yönetimi ve motivasyon"
+  },
+  {
+    "id": "4",
+    "name": "Dil Eğitimi",
+    "color": "#ef4444",
+    "icon": "globe",
+    "description": "İngilizce, Almanca, Fransızca ve diğer diller"
+  },
+  {
+    "id": "5",
+    "name": "Sağlık",
+    "color": "#8b5cf6",
+    "icon": "heart",
+    "description": "Beslenme, fitness, mental sağlık ve wellness"
+  },
+  {
+    "id": "6",
+    "name": "Sanat & Tasarım",
+    "color": "#ec4899",
+    "icon": "palette",
+    "description": "Grafik tasarım, fotoğrafçılık, müzik ve görsel sanatlar"
+  },
+  {
+    "id": "7",
+    "name": "Eğitim",
+    "color": "#06b6d4",
+    "icon": "book-open",
+    "description": "Öğretmenlik, eğitim teknolojileri ve pedagoji"
+  },
+  {
+    "id": "8",
+    "name": "Mühendislik",
+    "color": "#84cc16",
+    "icon": "cog",
+    "description": "Makine, elektrik, inşaat ve endüstri mühendisliği"
+  }
+]

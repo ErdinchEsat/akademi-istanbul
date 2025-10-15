@@ -1,0 +1,124 @@
+{
+  "courseId": "python-data-ml",
+  "weeks": [
+    {
+      "id": "week-1",
+      "title": "Python Temelleri ve Veri Manipülasyonu",
+      "summary": "Python programlama temelleri ve veri manipülasyonu kütüphaneleri",
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "title": "Python Kurulumu ve Jupyter Notebook",
+          "duration": "25:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "description": "Python kurulumu, Jupyter Notebook kullanımı ve veri bilimi ortamı kurulumu"
+        },
+        {
+          "id": "lesson-1-2",
+          "title": "NumPy ile Sayısal Hesaplamalar",
+          "duration": "35:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+          "description": "NumPy arrays, matematiksel işlemler ve vektörizasyon"
+        },
+        {
+          "id": "lesson-1-3",
+          "title": "Pandas ile Veri Manipülasyonu",
+          "duration": "42:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "description": "DataFrame oluşturma, veri okuma, filtreleme ve dönüştürme"
+        },
+        {
+          "id": "lesson-1-4",
+          "title": "Veri Temizleme ve Ön İşleme",
+          "duration": "38:45",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "description": "Eksik veri, outlier tespiti ve veri dönüştürme teknikleri"
+        }
+      ]
+    },
+    {
+      "id": "week-2",
+      "title": "Veri Görselleştirme",
+      "summary": "Matplotlib, Seaborn ve Plotly ile veri görselleştirme",
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "title": "Matplotlib ile Temel Grafikler",
+          "duration": "32:10",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "description": "Temel grafik türleri, histogram, scatter plot ve line plot"
+        },
+        {
+          "id": "lesson-2-2",
+          "title": "Seaborn ile İstatistiksel Görselleştirme",
+          "duration": "36:25",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+          "description": "Seaborn ile heatmap, pairplot ve istatistiksel grafikler"
+        },
+        {
+          "id": "lesson-2-3",
+          "title": "Plotly ile İnteraktif Görselleştirme",
+          "duration": "28:40",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "description": "Plotly ile interaktif grafikler ve dashboard oluşturma"
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "title": "Makine Öğrenmesi Temelleri",
+      "summary": "Scikit-learn ile makine öğrenmesi algoritmaları",
+      "lessons": [
+        {
+          "id": "lesson-3-1",
+          "title": "Makine Öğrenmesi Kavramları",
+          "duration": "40:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "description": "Supervised/unsupervised learning, overfitting ve model değerlendirme"
+        },
+        {
+          "id": "lesson-3-2",
+          "title": "Sınıflandırma Algoritmaları",
+          "duration": "45:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "description": "Logistic Regression, Decision Trees, Random Forest ve SVM"
+        },
+        {
+          "id": "lesson-3-3",
+          "title": "Regresyon Algoritmaları",
+          "duration": "38:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+          "description": "Linear Regression, Polynomial Regression ve Ridge/Lasso"
+        }
+      ]
+    },
+    {
+      "id": "week-4",
+      "title": "Gelişmiş Makine Öğrenmesi",
+      "summary": "Ensemble methods, clustering ve model optimizasyonu",
+      "lessons": [
+        {
+          "id": "lesson-4-1",
+          "title": "Ensemble Methods",
+          "duration": "42:25",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+          "description": "Bagging, Boosting, AdaBoost ve Gradient Boosting"
+        },
+        {
+          "id": "lesson-4-2",
+          "title": "Clustering Algoritmaları",
+          "duration": "35:40",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+          "description": "K-Means, Hierarchical Clustering ve DBSCAN"
+        },
+        {
+          "id": "lesson-4-3",
+          "title": "Model Optimizasyonu ve Hyperparameter Tuning",
+          "duration": "33:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "description": "Grid Search, Random Search ve Cross-validation"
+        }
+      ]
+    }
+  ]
+}

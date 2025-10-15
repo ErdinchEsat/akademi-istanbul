@@ -1,0 +1,87 @@
+[
+  {
+    "id": "1",
+    "name": "İstanbul Teknik Üniversitesi",
+    "logo": "/Logolar/İstanbul Teknik.jpg",
+    "about": "Türkiye'nin en köklü teknik üniversitesi. 250 yıllık geçmişi ile mühendislik ve teknoloji alanında öncü kurum.",
+    "website": "https://www.itu.edu.tr",
+    "socialLinks": {
+      "twitter": "https://twitter.com/itu",
+      "linkedin": "https://linkedin.com/company/itu",
+      "youtube": "https://youtube.com/itu"
+    },
+    "stats": {
+      "students": 35000,
+      "courses": 150,
+      "rating": 4.8
+    }
+  },
+  {
+    "id": "2",
+    "name": "Boğaziçi Üniversitesi",
+    "logo": "/Logolar/Boğaziçi.png",
+    "about": "Türkiye'nin en prestijli üniversitelerinden biri. Sosyal bilimler, mühendislik ve doğa bilimleri alanlarında güçlü.",
+    "website": "https://www.boun.edu.tr",
+    "socialLinks": {
+      "twitter": "https://twitter.com/boun",
+      "linkedin": "https://linkedin.com/company/boun",
+      "youtube": "https://youtube.com/boun"
+    },
+    "stats": {
+      "students": 18000,
+      "courses": 120,
+      "rating": 4.9
+    }
+  },
+  {
+    "id": "3",
+    "name": "Sabancı Üniversitesi",
+    "logo": "/Logolar/Sabancı.png",
+    "about": "İnovasyon ve girişimcilik odaklı eğitim anlayışı ile öne çıkan özel üniversite.",
+    "website": "https://www.sabanciuniv.edu",
+    "socialLinks": {
+      "twitter": "https://twitter.com/sabanciuniv",
+      "linkedin": "https://linkedin.com/company/sabanciuniv",
+      "youtube": "https://youtube.com/sabanciuniv"
+    },
+    "stats": {
+      "students": 8000,
+      "courses": 80,
+      "rating": 4.7
+    }
+  },
+  {
+    "id": "4",
+    "name": "Koç Üniversitesi",
+    "logo": "/Logolar/Koç.png",
+    "about": "Araştırma odaklı eğitim modeli ile Türkiye'nin önde gelen özel üniversitelerinden biri.",
+    "website": "https://www.ku.edu.tr",
+    "socialLinks": {
+      "twitter": "https://twitter.com/kocuniversity",
+      "linkedin": "https://linkedin.com/company/kocuniversity",
+      "youtube": "https://youtube.com/kocuniversity"
+    },
+    "stats": {
+      "students": 7000,
+      "courses": 90,
+      "rating": 4.8
+    }
+  },
+  {
+    "id": "5",
+    "name": "Bilgi Üniversitesi",
+    "logo": "/Logolar/Bilgi üniversitesi.png",
+    "about": "Yaratıcı endüstriler ve dijital dönüşüm alanlarında uzmanlaşmış üniversite.",
+    "website": "https://www.bilgi.edu.tr",
+    "socialLinks": {
+      "twitter": "https://twitter.com/bilgiuniv",
+      "linkedin": "https://linkedin.com/company/bilgiuniv",
+      "youtube": "https://youtube.com/bilgiuniv"
+    },
+    "stats": {
+      "students": 12000,
+      "courses": 100,
+      "rating": 4.6
+    }
+  }
+]

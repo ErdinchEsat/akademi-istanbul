@@ -1,0 +1,117 @@
+{
+  "courseId": "react-native",
+  "weeks": [
+    {
+      "id": "week-1",
+      "title": "React Native Temelleri",
+      "summary": "React Native kurulumu ve temel kavramlar",
+      "lessons": [
+        {
+          "id": "lesson-1-1",
+          "title": "React Native Nedir?",
+          "duration": "26:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+          "description": "React Native kavramı, avantajları ve native geliştirmeden farkları"
+        },
+        {
+          "id": "lesson-1-2",
+          "title": "Geliştirme Ortamı Kurulumu",
+          "duration": "35:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+          "description": "Node.js, React Native CLI, Android Studio ve Xcode kurulumu"
+        },
+        {
+          "id": "lesson-1-3",
+          "title": "İlk React Native Projesi",
+          "duration": "32:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+          "description": "Proje oluşturma, emülatör kurulumu ve ilk uygulama"
+        }
+      ]
+    },
+    {
+      "id": "week-2",
+      "title": "Components ve Navigation",
+      "summary": "React Native bileşenleri ve navigasyon sistemi",
+      "lessons": [
+        {
+          "id": "lesson-2-1",
+          "title": "Temel Components",
+          "duration": "38:25",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+          "description": "View, Text, Image, ScrollView ve temel bileşenler"
+        },
+        {
+          "id": "lesson-2-2",
+          "title": "Styling ve Layout",
+          "duration": "42:10",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4",
+          "description": "StyleSheet, Flexbox layout ve responsive tasarım"
+        },
+        {
+          "id": "lesson-2-3",
+          "title": "React Navigation",
+          "duration": "45:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4",
+          "description": "Stack, Tab ve Drawer navigation kurulumu"
+        }
+      ]
+    },
+    {
+      "id": "week-3",
+      "title": "State Management ve API",
+      "summary": "State yönetimi, API entegrasyonu ve veri işleme",
+      "lessons": [
+        {
+          "id": "lesson-3-1",
+          "title": "State ve Props",
+          "duration": "33:45",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4",
+          "description": "useState, useEffect ve component lifecycle"
+        },
+        {
+          "id": "lesson-3-2",
+          "title": "API Entegrasyonu",
+          "duration": "40:20",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+          "description": "Fetch API, axios kullanımı ve error handling"
+        },
+        {
+          "id": "lesson-3-3",
+          "title": "Context API ve Redux",
+          "duration": "36:15",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+          "description": "Context API, Redux Toolkit ve global state yönetimi"
+        }
+      ]
+    },
+    {
+      "id": "week-4",
+      "title": "Native Features ve Deployment",
+      "summary": "Native özellikler, platform API'leri ve uygulama yayınlama",
+      "lessons": [
+        {
+          "id": "lesson-4-1",
+          "title": "Native Modules",
+          "duration": "44:30",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/VolkswagenGTIReview.mp4",
+          "description": "Camera, GPS, push notification ve native özellikler"
+        },
+        {
+          "id": "lesson-4-2",
+          "title": "Platform Specific Code",
+          "duration": "32:25",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WeAreGoingOnBullrun.mp4",
+          "description": "iOS ve Android için platform-specific kod yazma"
+        },
+        {
+          "id": "lesson-4-3",
+          "title": "Build ve Deployment",
+          "duration": "38:40",
+          "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/WhatCarCanYouGetForAGrand.mp4",
+          "description": "APK/IPA oluşturma, App Store ve Google Play yayınlama"
+        }
+      ]
+    }
+  ]
+}

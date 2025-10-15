@@ -1,0 +1,495 @@
+[
+  {
+    "id": "1",
+    "slug": "react-ile-modern-web-gelistirme",
+    "title": "React ile Modern Web Geliştirme",
+    "companyId": "1",
+    "categoryIds": ["1"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 299,
+    "isFree": false,
+    "rating": 4.8,
+    "enrollments": 1250,
+    "thumbnail": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "React, Redux ve modern JavaScript ile profesyonel web uygulamaları geliştirin.",
+    "longDescription": "Bu kapsamlı kurs ile React.js'in temellerinden ileri seviye konularına kadar her şeyi öğreneceksiniz. Redux state yönetimi, React Router, hooks ve modern JavaScript özelliklerini kullanarak gerçek projeler geliştireceksiniz.",
+    "whatYouWillLearn": [
+      "React.js temelleri ve bileşen yapısı",
+      "State ve props yönetimi",
+      "React Hooks kullanımı",
+      "Redux ile state yönetimi",
+      "React Router ile sayfa yönlendirme",
+      "API entegrasyonu ve veri yönetimi",
+      "Test yazma ve debugging",
+      "Performans optimizasyonu"
+    ],
+    "requirements": [
+      "Temel HTML, CSS ve JavaScript bilgisi",
+      "Node.js ve npm kurulumu",
+      "Code editor (VS Code önerilir)",
+      "Git versiyon kontrolü temel bilgisi"
+    ],
+    "tags": ["React", "JavaScript", "Frontend", "Web Development"],
+    "createdAt": "2024-01-15T00:00:00Z",
+    "duration": "45 saat",
+    "instructor": {
+      "name": "Dr. Ahmet Yılmaz",
+      "title": "Yazılım Mühendisliği Öğretim Üyesi",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face",
+      "bio": "10 yıllık yazılım geliştirme deneyimi, React ve modern web teknolojileri uzmanı."
+    }
+  },
+  {
+    "id": "2",
+    "slug": "python-ile-veri-bilimi-ve-makine-ogrenmesi",
+    "title": "Python ile Veri Bilimi ve Makine Öğrenmesi",
+    "companyId": "2",
+    "categoryIds": ["1"],
+    "difficulty": "beginner",
+    "language": "tr",
+    "mode": "online",
+    "price": 0,
+    "isFree": true,
+    "rating": 4.9,
+    "enrollments": 3200,
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Python ile veri analizi, görselleştirme ve makine öğrenmesi algoritmalarını öğrenin.",
+    "longDescription": "Bu kurs ile Python programlama dilini kullanarak veri bilimi süreçlerini öğreneceksiniz. Pandas, NumPy, Matplotlib ve Scikit-learn kütüphanelerini kullanarak gerçek veri setleri üzerinde çalışacaksınız.",
+    "whatYouWillLearn": [
+      "Python temelleri ve veri yapıları",
+      "Pandas ile veri manipülasyonu",
+      "NumPy ile sayısal hesaplamalar",
+      "Matplotlib ve Seaborn ile veri görselleştirme",
+      "Scikit-learn ile makine öğrenmesi",
+      "Veri temizleme ve ön işleme",
+      "Model değerlendirme ve optimizasyon",
+      "Gerçek projeler üzerinde çalışma"
+    ],
+    "requirements": [
+      "Temel matematik bilgisi",
+      "Bilgisayar kullanım deneyimi",
+      "Python kurulumu (kurs içinde anlatılacak)"
+    ],
+    "tags": ["Python", "Data Science", "Machine Learning", "Analytics"],
+    "createdAt": "2024-02-01T00:00:00Z",
+    "duration": "60 saat",
+    "instructor": {
+      "name": "Prof. Dr. Zeynep Kaya",
+      "title": "Veri Bilimi Bölüm Başkanı",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face",
+      "bio": "15 yıllık veri bilimi deneyimi, makine öğrenmesi ve yapay zeka uzmanı."
+    }
+  },
+  {
+    "id": "3",
+    "slug": "girisimcilik-ve-is-kurma-rehberi",
+    "title": "Girişimcilik ve İş Kurma Rehberi",
+    "companyId": "3",
+    "categoryIds": ["2"],
+    "difficulty": "beginner",
+    "language": "tr",
+    "mode": "hybrid",
+    "price": 199,
+    "isFree": false,
+    "rating": 4.7,
+    "enrollments": 890,
+    "thumbnail": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Kendi işinizi kurmak için gerekli tüm bilgi ve becerileri kazanın.",
+    "longDescription": "Bu kapsamlı kurs ile girişimcilik dünyasına adım atacaksınız. İş planı hazırlama, finansman bulma, pazarlama stratejileri ve işletme yönetimi konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Girişimcilik kavramları ve ekosistem",
+      "İş fikri geliştirme ve değerlendirme",
+      "İş planı hazırlama",
+      "Finansman kaynakları ve yatırım alma",
+      "Pazarlama ve satış stratejileri",
+      "İnsan kaynakları yönetimi",
+      "Muhasebe ve finansal yönetim",
+      "Büyüme stratejileri"
+    ],
+    "requirements": [
+      "İş dünyasına ilgi",
+      "Temel bilgisayar kullanımı",
+      "Analitik düşünme becerisi"
+    ],
+    "tags": ["Entrepreneurship", "Business", "Startup", "Management"],
+    "createdAt": "2024-01-20T00:00:00Z",
+    "duration": "35 saat",
+    "instructor": {
+      "name": "Mehmet Özkan",
+      "title": "Girişimci ve İş Geliştirme Uzmanı",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
+      "bio": "3 başarılı startup kurucusu, 10 yıllık girişimcilik deneyimi."
+    }
+  },
+  {
+    "id": "4",
+    "slug": "ingilizce-akademik-yazma",
+    "title": "İngilizce Akademik Yazma",
+    "companyId": "4",
+    "categoryIds": ["4"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 149,
+    "isFree": false,
+    "rating": 4.6,
+    "enrollments": 2100,
+    "thumbnail": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Akademik İngilizce yazma becerilerinizi geliştirin ve uluslararası standartlarda makale yazın.",
+    "longDescription": "Bu kurs ile akademik İngilizce yazma becerilerinizi geliştireceksiniz. Essay yazma, araştırma makalesi hazırlama, kaynak kullanma ve akademik dil kullanımı konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Akademik yazı türleri ve formatları",
+      "Essay yapısı ve organizasyonu",
+      "Araştırma yöntemleri ve kaynak kullanımı",
+      "APA ve MLA citation stilleri",
+      "Akademik dil ve ton kullanımı",
+      "Argument geliştirme ve destekleme",
+      "Paragraf yazma teknikleri",
+      "Revizyon ve editing süreçleri"
+    ],
+    "requirements": [
+      "Orta seviye İngilizce bilgisi",
+      "Temel bilgisayar kullanımı",
+      "Akademik yazma motivasyonu"
+    ],
+    "tags": ["English", "Academic Writing", "Research", "Language"],
+    "createdAt": "2024-02-10T00:00:00Z",
+    "duration": "25 saat",
+    "instructor": {
+      "name": "Dr. Sarah Johnson",
+      "title": "İngiliz Dili ve Edebiyatı Öğretim Üyesi",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face",
+      "bio": "15 yıllık akademik yazma deneyimi, uluslararası dergilerde yayınları bulunan uzman."
+    }
+  },
+  {
+    "id": "5",
+    "slug": "dijital-pazarlama-ve-sosyal-medya-stratejileri",
+    "title": "Dijital Pazarlama ve Sosyal Medya Stratejileri",
+    "companyId": "5",
+    "categoryIds": ["2"],
+    "difficulty": "beginner",
+    "language": "tr",
+    "mode": "online",
+    "price": 0,
+    "isFree": true,
+    "rating": 4.5,
+    "enrollments": 4500,
+    "thumbnail": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Dijital pazarlama dünyasında başarılı olmak için gerekli tüm araçları ve stratejileri öğrenin.",
+    "longDescription": "Bu kapsamlı kurs ile dijital pazarlama dünyasının tüm yönlerini öğreneceksiniz. SEO, sosyal medya pazarlaması, e-posta pazarlaması, Google Ads ve analitik konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Dijital pazarlama temelleri",
+      "SEO ve arama motoru optimizasyonu",
+      "Sosyal medya pazarlaması",
+      "Google Ads ve Facebook Ads",
+      "E-posta pazarlaması",
+      "İçerik pazarlaması",
+      "Web analitik ve KPI'lar",
+      "Dijital pazarlama stratejisi geliştirme"
+    ],
+    "requirements": [
+      "Temel bilgisayar kullanımı",
+      "İnternet ve sosyal medya deneyimi",
+      "Pazarlama ilgisi"
+    ],
+    "tags": ["Digital Marketing", "SEO", "Social Media", "Advertising"],
+    "createdAt": "2024-01-25T00:00:00Z",
+    "duration": "40 saat",
+    "instructor": {
+      "name": "Elif Demir",
+      "title": "Dijital Pazarlama Uzmanı",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face",
+      "bio": "8 yıllık dijital pazarlama deneyimi, Fortune 500 şirketlerinde çalışmış uzman."
+    }
+  },
+  {
+    "id": "6",
+    "slug": "python-programlamaya-temelleri",
+    "title": "Python Programlamaya Temelleri",
+    "companyId": "1",
+    "categoryIds": ["1"],
+    "difficulty": "beginner",
+    "language": "tr",
+    "mode": "online",
+    "price": 199,
+    "isFree": false,
+    "rating": 4.7,
+    "enrollments": 3200,
+    "thumbnail": "https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Python programlama dilinin temellerini öğrenin ve programlama dünyasına adım atın.",
+    "longDescription": "Bu kurs ile Python programlama dilinin temellerini öğreneceksiniz. Değişkenler, fonksiyonlar, döngüler ve veri yapıları konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Python temel sözdizimi",
+      "Değişkenler ve veri tipleri",
+      "Fonksiyonlar ve modüller",
+      "Döngüler ve koşullar",
+      "Liste ve sözlük işlemleri",
+      "Dosya işlemleri",
+      "Hata yönetimi",
+      "Basit projeler geliştirme"
+    ],
+    "requirements": [
+      "Temel bilgisayar kullanımı",
+      "Matematik bilgisi",
+      "Programlama ilgisi"
+    ],
+    "tags": ["Python", "Programming", "Beginner", "Coding"],
+    "createdAt": "2024-02-01T00:00:00Z",
+    "duration": "35 saat",
+    "instructor": {
+      "name": "Prof. Dr. Mehmet Kaya",
+      "title": "Bilgisayar Mühendisliği Öğretim Üyesi",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
+      "bio": "20 yıllık programlama deneyimi, Python ve yapay zeka uzmanı."
+    }
+  },
+  {
+    "id": "7",
+    "slug": "veri-analizi-ve-gorsellestirme",
+    "title": "Veri Analizi ve Görselleştirme",
+    "companyId": "2",
+    "categoryIds": ["1"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 299,
+    "isFree": false,
+    "rating": 4.8,
+    "enrollments": 2100,
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Veri analizi tekniklerini öğrenin ve etkileyici görselleştirmeler oluşturun.",
+    "longDescription": "Bu kurs ile veri analizi dünyasına giriş yapacaksınız. Pandas, NumPy, Matplotlib ve Seaborn kütüphanelerini kullanarak profesyonel analizler yapmayı öğreneceksiniz.",
+    "whatYouWillLearn": [
+      "Veri temizleme ve hazırlama",
+      "Pandas ile veri manipülasyonu",
+      "NumPy ile sayısal hesaplamalar",
+      "Matplotlib ile grafik oluşturma",
+      "Seaborn ile istatistiksel görselleştirme",
+      "Veri analizi teknikleri",
+      "Raporlama ve sunum",
+      "Gerçek projeler"
+    ],
+    "requirements": [
+      "Temel Python bilgisi",
+      "Matematik ve istatistik bilgisi",
+      "Excel kullanım deneyimi"
+    ],
+    "tags": ["Data Analysis", "Python", "Visualization", "Statistics"],
+    "createdAt": "2024-02-05T00:00:00Z",
+    "duration": "42 saat",
+    "instructor": {
+      "name": "Dr. Ayşe Yılmaz",
+      "title": "Veri Bilimi Uzmanı",
+      "avatar": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=80&h=80&fit=crop&crop=face",
+      "bio": "10 yıllık veri analizi deneyimi, büyük şirketlerde veri bilimi projeleri yönetmiş."
+    }
+  },
+  {
+    "id": "8",
+    "slug": "react-native-ile-mobil-uygulama-gelistirme",
+    "title": "React Native ile Mobil Uygulama Geliştirme",
+    "companyId": "3",
+    "categoryIds": ["1"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 399,
+    "isFree": false,
+    "rating": 4.6,
+    "enrollments": 1800,
+    "thumbnail": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "iOS ve Android için tek kodla mobil uygulama geliştirin.",
+    "longDescription": "React Native ile hem iOS hem de Android platformları için mobil uygulama geliştirmeyi öğreneceksiniz. Tek kod tabanı ile iki platformda çalışan uygulamalar oluşturacaksınız.",
+    "whatYouWillLearn": [
+      "React Native temelleri",
+      "Bileşen geliştirme",
+      "Navigasyon sistemi",
+      "State yönetimi",
+      "API entegrasyonu",
+      "Native modül kullanımı",
+      "Uygulama test etme",
+      "Store'a yükleme"
+    ],
+    "requirements": [
+      "JavaScript ve React bilgisi",
+      "Temel programlama deneyimi",
+      "Node.js kurulumu"
+    ],
+    "tags": ["React Native", "Mobile", "iOS", "Android"],
+    "createdAt": "2024-02-10T00:00:00Z",
+    "duration": "50 saat",
+    "instructor": {
+      "name": "Emre Özkan",
+      "title": "Mobil Uygulama Geliştirici",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face",
+      "bio": "7 yıllık mobil uygulama geliştirme deneyimi, App Store'da 50+ uygulama."
+    }
+  },
+  {
+    "id": "9",
+    "slug": "blockchain-ve-kripto-para",
+    "title": "Blockchain ve Kripto Para Teknolojileri",
+    "companyId": "4",
+    "categoryIds": ["1"],
+    "difficulty": "advanced",
+    "language": "tr",
+    "mode": "online",
+    "price": 499,
+    "isFree": false,
+    "rating": 4.9,
+    "enrollments": 1200,
+    "thumbnail": "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Blockchain teknolojisini derinlemesine öğrenin ve kripto para dünyasını keşfedin.",
+    "longDescription": "Bu kurs ile blockchain teknolojisinin tüm yönlerini öğreneceksiniz. Bitcoin, Ethereum, smart contract'lar ve DeFi konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Blockchain teknolojisi temelleri",
+      "Kriptografi ve hash fonksiyonları",
+      "Bitcoin ve altcoin'ler",
+      "Ethereum ve smart contract'lar",
+      "DeFi protokolleri",
+      "NFT teknolojisi",
+      "Blockchain güvenliği",
+      "Gelecek trendleri"
+    ],
+    "requirements": [
+      "Temel programlama bilgisi",
+      "Kriptografi ilgisi",
+      "Finansal teknoloji merakı"
+    ],
+    "tags": ["Blockchain", "Cryptocurrency", "DeFi", "Smart Contracts"],
+    "createdAt": "2024-02-15T00:00:00Z",
+    "duration": "60 saat",
+    "instructor": {
+      "name": "Dr. Can Arslan",
+      "title": "Blockchain Uzmanı",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
+      "bio": "12 yıllık blockchain araştırması, kripto para borsalarında danışmanlık yapmış."
+    }
+  },
+  {
+    "id": "10",
+    "slug": "yapay-zeka-ve-makine-ogrenmesi",
+    "title": "Yapay Zeka ve Makine Öğrenmesi",
+    "companyId": "5",
+    "categoryIds": ["1"],
+    "difficulty": "advanced",
+    "language": "tr",
+    "mode": "online",
+    "price": 599,
+    "isFree": false,
+    "rating": 4.9,
+    "enrollments": 950,
+    "thumbnail": "https://images.unsplash.com/photo-1677442136019-21780ccdd014?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Yapay zeka dünyasına giriş yapın ve makine öğrenmesi algoritmalarını öğrenin.",
+    "longDescription": "Bu kurs ile yapay zeka ve makine öğrenmesi dünyasına giriş yapacaksınız. TensorFlow, PyTorch ve scikit-learn kütüphanelerini kullanarak AI projeleri geliştireceksiniz.",
+    "whatYouWillLearn": [
+      "Yapay zeka temelleri",
+      "Makine öğrenmesi algoritmaları",
+      "Derin öğrenme ve sinir ağları",
+      "TensorFlow ve PyTorch",
+      "Veri ön işleme",
+      "Model eğitimi ve değerlendirme",
+      "Doğal dil işleme",
+      "Görüntü işleme"
+    ],
+    "requirements": [
+      "İleri Python bilgisi",
+      "Matematik ve istatistik",
+      "Veri analizi deneyimi"
+    ],
+    "tags": ["AI", "Machine Learning", "Deep Learning", "Python"],
+    "createdAt": "2024-02-20T00:00:00Z",
+    "duration": "70 saat",
+    "instructor": {
+      "name": "Prof. Dr. Zeynep Kaya",
+      "title": "Yapay Zeka Araştırmacısı",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face",
+      "bio": "15 yıllık AI araştırması, uluslararası konferanslarda 100+ makale yayınlamış."
+    }
+  },
+  {
+    "id": "11",
+    "slug": "siber-guvenlik-temelleri",
+    "title": "Siber Güvenlik Temelleri",
+    "companyId": "1",
+    "categoryIds": ["1"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 0,
+    "isFree": true,
+    "rating": 4.7,
+    "enrollments": 5600,
+    "thumbnail": "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "Siber güvenlik dünyasına giriş yapın ve temel güvenlik kavramlarını öğrenin.",
+    "longDescription": "Bu kurs ile siber güvenlik dünyasına giriş yapacaksınız. Ağ güvenliği, şifreleme, penetration testing ve güvenlik protokolleri konularında uzmanlaşacaksınız.",
+    "whatYouWillLearn": [
+      "Siber güvenlik temelleri",
+      "Ağ güvenliği protokolleri",
+      "Şifreleme algoritmaları",
+      "Penetration testing",
+      "Güvenlik açığı analizi",
+      "Incident response",
+      "Güvenlik politikaları",
+      "Ethical hacking"
+    ],
+    "requirements": [
+      "Temel bilgisayar ağları bilgisi",
+      "Linux komut satırı deneyimi",
+      "Güvenlik ilgisi"
+    ],
+    "tags": ["Cybersecurity", "Network Security", "Ethical Hacking", "Encryption"],
+    "createdAt": "2024-02-25T00:00:00Z",
+    "duration": "45 saat",
+    "instructor": {
+      "name": "Ahmet Güven",
+      "title": "Siber Güvenlik Uzmanı",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face",
+      "bio": "10 yıllık siber güvenlik deneyimi, büyük şirketlerde güvenlik danışmanlığı yapmış."
+    }
+  },
+  {
+    "id": "12",
+    "slug": "bulut-bilisim-ve-devops",
+    "title": "Bulut Bilişim ve DevOps",
+    "companyId": "2",
+    "categoryIds": ["1"],
+    "difficulty": "intermediate",
+    "language": "tr",
+    "mode": "online",
+    "price": 399,
+    "isFree": false,
+    "rating": 4.8,
+    "enrollments": 2400,
+    "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=400&h=225&fit=crop&crop=center",
+    "shortDescription": "AWS, Azure ve Google Cloud ile bulut teknolojilerini öğrenin.",
+    "longDescription": "Bu kurs ile bulut bilişim dünyasına giriş yapacaksınız. AWS, Azure ve Google Cloud platformlarını kullanarak DevOps süreçlerini öğreneceksiniz.",
+    "whatYouWillLearn": [
+      "Bulut bilişim temelleri",
+      "AWS servisleri",
+      "Azure platformu",
+      "Google Cloud Platform",
+      "Docker ve Kubernetes",
+      "CI/CD pipeline'ları",
+      "Infrastructure as Code",
+      "Monitoring ve logging"
+    ],
+    "requirements": [
+      "Temel sistem yönetimi",
+      "Linux komut satırı",
+      "Networking bilgisi"
+    ],
+    "tags": ["Cloud Computing", "AWS", "Azure", "DevOps"],
+    "createdAt": "2024-03-01T00:00:00Z",
+    "duration": "55 saat",
+    "instructor": {
+      "name": "Mehmet Bulut",
+      "title": "DevOps Mühendisi",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face",
+      "bio": "8 yıllık DevOps deneyimi, büyük şirketlerde cloud migration projeleri yönetmiş."
+    }
+  }
+]
